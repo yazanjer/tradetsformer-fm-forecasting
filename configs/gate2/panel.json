@@ -1,0 +1,14 @@
+{
+  "partners": {
+    "TR": {"reporter": 792, "start": "2003-06"},
+    "IN": {"reporter": 699, "start": "2011-01"},
+    "US": {"reporter": 842, "start": "2010-01"},
+    "CN": {"reporter": 156, "start": "2016-01"}
+  },
+  "flows": {"X": "imports_mirror", "M": "exports_mirror"},
+  "end": "2024-12",
+  "selection_end": "2022-12",
+  "value_share": 0.90,
+  "include_other": true,
+  "include_total": true
+}

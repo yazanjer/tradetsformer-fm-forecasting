@@ -1,0 +1,37 @@
+{
+ "phases": {
+  "bt": {
+   "train_end": "2021-12",
+   "origins": [
+    "2021-12",
+    "2022-11"
+   ],
+   "score_year": 2022
+  },
+  "val": {
+   "train_end": "2022-12",
+   "origins": [
+    "2022-12",
+    "2023-11"
+   ],
+   "score_year": 2023
+  },
+  "test": {
+   "train_end": "2023-12",
+   "origins": [
+    "2023-12",
+    "2024-11"
+   ],
+   "score_year": 2024
+  }
+ },
+ "h": 12,
+ "season": 12,
+ "report_h": [
+  1,
+  3,
+  12
+ ],
+ "transform": "log1p",
+ "primary_metric": "MASE (mean over series of mean absolute error over all scored origin-horizon pairs, scaled by in-sample seasonal-naive MAE up to train_end)"
+}

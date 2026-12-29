@@ -1,0 +1,63 @@
+{
+  "model_id": "amazon/chronos-2",
+  "h": 12,
+  "context_length": 120,
+  "variants": {
+    "c2-zs": {
+      "covariates": false,
+      "cross_learning": false,
+      "finetune": false
+    },
+    "c2-cov": {
+      "covariates": true,
+      "cross_learning": false,
+      "finetune": false
+    },
+    "c2-cov-xl": {
+      "covariates": true,
+      "cross_learning": true,
+      "finetune": false
+    },
+    "c2-ft-cov": {
+      "covariates": true,
+      "cross_learning": false,
+      "finetune": true,
+      "ft_mode": "lora",
+      "lr": 1e-05,
+      "steps": 300,
+      "batch_size": 64
+    },
+    "c2-cov-xlgrp": {
+      "covariates": true,
+      "cross_learning": "group",
+      "finetune": false
+    },
+    "c2-xl": {
+      "covariates": false,
+      "cross_learning": true,
+      "finetune": false
+    },
+    "c2-cov-xl-ctx36": {
+      "covariates": true,
+      "cross_learning": true,
+      "finetune": false,
+      "context_length": 36
+    },
+    "c2-cov-xl-ctx72": {
+      "covariates": true,
+      "cross_learning": true,
+      "finetune": false,
+      "context_length": 72
+    },
+    "c2-route-xl": {
+      "covariates": "route",
+      "cross_learning": true,
+      "finetune": false
+    },
+    "c2-route2-xl": {
+      "covariates": "route2",
+      "cross_learning": true,
+      "finetune": false
+    }
+  }
+}

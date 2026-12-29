@@ -1,0 +1,13 @@
+pandas==2.3.3
+pyarrow
+statsforecast==2.1.1
+neuralforecast==3.3.0
+prophet==1.5.0
+utilsforecast==0.2.17
+requests
+chronos-forecasting
+transformers
+torch
+matplotlib
+scipy
+hijridate

@@ -1,0 +1,111 @@
+{
+ "statistical": [
+  "SeasonalNaive"
+ ],
+ "deep": {
+  "DLinear@is24es": {
+   "input_size": 24,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "DLinear@is36es": {
+   "input_size": 36,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "NBEATS@is24es": {
+   "input_size": 24,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "NBEATS@is36es": {
+   "input_size": 36,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "DeepAR@is24es": {
+   "input_size": 24,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "DeepAR@is36es": {
+   "input_size": 36,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "TFT@is24es": {
+   "input_size": 24,
+   "max_steps": 2000,
+   "hidden_size": 32,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "TFT@is36es": {
+   "input_size": 36,
+   "max_steps": 2000,
+   "hidden_size": 32,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "PatchTST@is24es": {
+   "input_size": 24,
+   "max_steps": 2000,
+   "patch_len": 6,
+   "stride": 3,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "PatchTST@is36es": {
+   "input_size": 36,
+   "max_steps": 2000,
+   "patch_len": 6,
+   "stride": 3,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "iTransformer@is24es": {
+   "input_size": 24,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  },
+  "iTransformer@is36es": {
+   "input_size": 36,
+   "max_steps": 2000,
+   "val_size": 12,
+   "val_check_steps": 50,
+   "early_stop_patience_steps": 5
+  }
+ },
+ "common": {
+  "scaler_type": "robust",
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "val_check_steps": 100000
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "note": "P8 tuned deep baselines: early stopping on the last 12 training months (validation checks every 50 steps, patience 5, at most 2000 steps), input window 24 or 36 months; the setting with the lower validation MASE (seed 1) per model is run on the test year with 5 seeds."
+}

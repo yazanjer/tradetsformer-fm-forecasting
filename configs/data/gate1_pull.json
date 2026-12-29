@@ -1,0 +1,18 @@
+{
+  "partner_iraq": 368,
+  "last_year": 2024,
+  "monthly_series": [
+    {"name": "TR", "reporter": 792, "earliest_year": 2003, "flows": ["X", "M"]},
+    {"name": "CN", "reporter": 156, "earliest_year": 2010, "flows": ["X", "M"]},
+    {"name": "IN", "reporter": 699, "earliest_year": 2010, "flows": ["X", "M"]},
+    {"name": "US", "reporter": 842, "earliest_year": 2003, "flows": ["X", "M"]}
+  ],
+  "annual_series": [
+    {"name": "AE", "reporter": 784, "earliest_year": 2003, "flows": ["X", "M"], "cmd": "AG2"}
+  ],
+  "iraq_reported_annual": {"reporter": 368, "partner": 0, "earliest_year": 2003, "cmd": "TOTAL"},
+  "monthly_cmd": "AG2",
+  "scan_month": 6,
+  "pace_seconds": 1.0,
+  "checkpoint_every": 100
+}

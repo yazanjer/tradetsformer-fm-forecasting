@@ -1,0 +1,13 @@
+{
+  "statistical": ["SeasonalNaive", "AutoETS", "AutoARIMA", "Prophet"],
+  "deep": {
+    "DLinear":      {"input_size": 24, "max_steps": 1000},
+    "NBEATS":       {"input_size": 24, "max_steps": 1000},
+    "DeepAR":       {"input_size": 24, "max_steps": 1000},
+    "TFT":          {"input_size": 24, "max_steps": 1000, "hidden_size": 32},
+    "PatchTST":     {"input_size": 24, "max_steps": 1000, "patch_len": 6, "stride": 3},
+    "iTransformer": {"input_size": 24, "max_steps": 1000}
+  },
+  "common": {"scaler_type": "robust", "learning_rate": 0.001, "batch_size": 32, "val_check_steps": 100000},
+  "seeds": [1, 2, 3, 4, 5]
+}

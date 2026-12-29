@@ -1,0 +1,5 @@
+{
+ "val_test_pearson": 0.8724918380383778,
+ "val_test_spearman": 0.8869565217391304,
+ "n_configs": 24
+}

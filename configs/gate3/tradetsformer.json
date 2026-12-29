@@ -1,0 +1,21 @@
+{
+  "input_size": 24,
+  "h": 12,
+  "patch_len": 6,
+  "stride": 3,
+  "d_model": 64,
+  "n_heads": 4,
+  "n_layers": 2,
+  "dropout": 0.1,
+  "use_calendar": true,
+  "use_brent": true,
+  "use_id_embeddings": true,
+  "use_cross_series": true,
+  "lambda_peak": 0.5,
+  "lambda_agg": 0.0,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "steps": 1500,
+  "batch_origins": 4,
+  "seeds": [1, 2]
+}
